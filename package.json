@@ -1,0 +1,1 @@
+{"name":"kexi","version":"1.0.0","type":"module","scripts":{"start":"node local.js","lint":"node lint.js","test":"node --test test.js","build":"node build.js"}}
